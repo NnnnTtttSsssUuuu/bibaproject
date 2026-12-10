@@ -28,13 +28,18 @@ header {
 main{
   padding: 0 0 0 10px;
 }
+
 h1 {
   font-family: "Zen Maru Gothic", sans-serif;
   font-size: 1.7rem;
   font-weight: 700;
   font-style: normal;
   height : 30px;
+}
 
+figure {
+  margin: 0;
+  padding: 0;
 }
 
 figcaption {
@@ -80,18 +85,14 @@ figcaption {
 }
 
 .mainImage {
-  width: 50%;
-  height: auto;
-  min-width: 400px;
-  left: 100px;
+  width: 80%;
+  max-width: 800px;
+  margin-left: 10px;
+  padding-left: 0px;
 }
 
 .mapImage {
-  width: 30%;
-  height: auto;
-  min-width: 400px;
-  left: 100px;
-  top: 1300px;
+  width: 680px;
 }
 
 .red {
@@ -149,11 +150,24 @@ figcaption {
 
 h1 {
   font-size: 1.3rem;
+  text-align: center;
 }
 
 .topTitle {
   font-size: 4rem;
     letter-spacing: 0.2em;
+}
+
+.mainImage {
+  width: 90%;
+}
+
+.mainLead{
+  font-size: 1.2rem;
+}
+
+.mapImage {
+  width: 90%;
 }
 
 .startDate {
