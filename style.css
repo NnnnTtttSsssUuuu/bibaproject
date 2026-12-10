@@ -2,10 +2,11 @@
 
 body {
   margin: 0;
-  padding: 0 0 0 8px;
+  padding: 0;
   font-family: "Zen Maru Gothic", sans-serif;
   font-weight: 400;
   font-style: normal;
+  font-size: 16px;
 }
 
 header {
@@ -16,22 +17,33 @@ header {
   z-index: 5;
   align-content: flex-start;
 
-  margin: 0;
+  margin: 0 0 10px 0;;
   padding: 0 0 0 8px;
   top: 0;
   left: 0;
   width: 100%;
-  height: 180px;
-
-      background-color: white;
+  background-color: white;
 }
 
+main{
+  padding: 0 0 0 10px;
+}
 h1 {
   font-family: "Zen Maru Gothic", sans-serif;
+  font-size: 1.7rem;
   font-weight: 700;
   font-style: normal;
   height : 30px;
 
+}
+
+figcaption {
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 0.6rem;
+  color: gray;
+  margin: 0 0 10px 0;
 }
 
 .topTitle {
@@ -39,11 +51,13 @@ h1 {
   font-weight: 700;
   font-style: normal;
   font-size: 5rem;
+    letter-spacing: 0.3em;
   color: limegreen;
   background-color: lightcyan;
   width: 100%;
   margin: 0 0 0 -10px;
   padding: 0 0 0 9px;
+  /* text-shadow: 2px 2px 4px black; */
 }
 
 .startDate {
@@ -51,10 +65,12 @@ h1 {
   font-weight: 700;
   font-style: normal;
   font-size: 2.5rem;
-  color: limegreen;
+
+  color: white;
+  background-color: limegreen;
 
   width: 100%;
-  margin: 5px 0 5px 10px;
+  margin: 0 0 0 -10px;
   padding: 0 0 0 9px;
 }
 
@@ -66,17 +82,25 @@ h1 {
 .mainImage {
   width: 50%;
   height: auto;
-  min-width: 200px;
+  min-width: 400px;
   left: 100px;
 }
 
 .mapImage {
   width: 30%;
   height: auto;
-  min-width: 200px;
+  min-width: 400px;
   left: 100px;
+  top: 1300px;
 }
 
+.red {
+  color: red;
+}
+
+.green {
+  color: limegreen;
+}
 
 .accordion {
   margin: 0;
@@ -113,4 +137,57 @@ h1 {
   height: auto;
   opacity: 1;
   line-height: normal;
+}
+
+#toiawase {
+  width: 640px;
+  height: auto;
+  min-height: 800px;
+}
+
+@media screen and (max-width: 700px) {
+
+h1 {
+  font-size: 1.3rem;
+}
+
+.topTitle {
+  font-size: 4rem;
+    letter-spacing: 0.2em;
+}
+
+.startDate {
+  font-size: 2rem;
+}
+
+#toiawase {
+  width: 480px;
+  height: auto;
+  min-height: 800px;
+}
+
+@media screen and (max-width: 480px) {
+
+  h1 {
+  font-size: 1rem;
+}
+
+.topTitle {
+  font-size: 3rem;
+    letter-spacing: 0.2em;
+  width: 100%;
+  margin: 0 0 0 -10px;
+  padding: 0 0 0 9px;
+}
+
+.startDate {
+  font-size: 1.5rem;
+}
+
+#toiawase {
+  width: 375px;
+  height: auto;
+  min-height: 600px;
+}
+
 }
